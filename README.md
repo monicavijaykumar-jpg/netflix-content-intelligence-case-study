@@ -28,22 +28,6 @@ Three attributes of a title are predicted from its metadata:
  
 ---
  
-## 🧭 Workflow
-```mermaid
-flowchart TD
-    A([START]) --> B["1. Dataset Collection<br/>Kaggle Netflix Titles, 8,807 records, 12 features"]
-    B --> C["2. Data Preprocessing<br/>Missing values, Label Encoding, TF-IDF"]
-    C --> D["3. Content Similarity<br/>Cosine Similarity, Top-5 recommendations"]
-    D --> E["4. Data Splitting<br/>80 percent training, 20 percent testing"]
-    E --> F["5. Apply Classification Algorithms<br/>Gradient Boosting, AdaBoost, SGD, Ridge"]
-    F --> G["6. Model Evaluation Metrics<br/>Accuracy, Precision, Recall, ROC Curve, ROC-AUC"]
-    G --> H["7. Compare Classification Models"]
-    H --> I["8. Select Best Performing Model"]
-    I --> J([END])
-```
- 
----
- 
 ## 🧹 1. Data Preprocessing
 - **Handling Missing Values:** The dataset contains 4,307 missing values. Missing text entries in director, cast and country were replaced with `Unknown`, and missing ratings were replaced with `Not Rated`. The 13 rows with a missing date added or duration could not be replaced, so they were deleted (8,794 records remain).
 - **Label Encoding:** Converted categorical text classes into numerical integer labels.
